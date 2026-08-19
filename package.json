@@ -1,6 +1,6 @@
 {
   "name": "dsh-enhance-workspace",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "DSH web plugin: enhance the workspace panel with multi-directory (multi-root) workspaces — group several directories as one workspace, pick one when starting a conversation, and edit roots in place.",
   "type": "module",
   "repository": {
@@ -55,7 +55,11 @@
     "@deepseek-ai/dsh-client-ui-conversation": "^0.1.0-rc.6"
   },
   "peerDependenciesMeta": {
-    "react": { "optional": true },
-    "react-dom": { "optional": true }
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
   }
 }
